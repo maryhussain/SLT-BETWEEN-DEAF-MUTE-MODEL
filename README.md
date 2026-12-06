@@ -2,11 +2,9 @@
 
 A deep learning project for recognizing Arabic sign language from video sequences using hand and body landmarks.
 
-## Project Overview
+## Graduation Project
 
-This project aims to recognize Arabic sign language expressions by extracting spatial and temporal features from sign language videos and feeding them into a deep learning model.
-
-The preprocessing pipeline uses MediaPipe Holistic to extract hand and body landmarks. The resulting sequences are normalized, resampled to a fixed number of frames, and prepared for model training.
+This project was developed as part of our university graduation project, "An Application to Facilitate Communication Between the Deaf and Mute in the Context of Daily Life at Home."
 
 ## Features
 
@@ -128,8 +126,9 @@ The prepared dataset files must be available in the locations expected by the sc
 - Expand the dataset with more signers and sign classes.
 - Investigate real-time sign recognition.
 
-## Author
+## Project Contributors:
+This model was developed collaboratively by **Mary Hussain** and **Lojain Sliman** as part of our graduation project.
+We worked together throughout the AI model development process, including dataset preparation, data preprocessing, landmark extraction, data augmentation, model design, training, experimentation, and evaluation.
 
-**Mary Hussain**
-
-GitHub: [maryhussain](https://github.com/maryhussain)
+**Mary Hussain** : GitHub: [maryhussain](https://github.com/maryhussain)
+**Lojain Sliman** : GitHub: [Lojain-Sliman](https://github.com/Lojain-Sliman)
