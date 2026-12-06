@@ -130,5 +130,5 @@ The prepared dataset files must be available in the locations expected by the sc
 This model was developed collaboratively by **Mary Hussain** and **Lojain Sliman** as part of our graduation project.
 We worked together throughout the AI model development process, including dataset preparation, data preprocessing, landmark extraction, data augmentation, model design, training, experimentation, and evaluation.
 
-**Mary Hussain** : GitHub: [maryhussain](https://github.com/maryhussain)
-**Lojain Sliman** : GitHub: [Lojain-Sliman](https://github.com/Lojain-Sliman)
+- **Mary Hussain** : GitHub: [maryhussain](https://github.com/maryhussain)
+- **Lojain Sliman** : GitHub: [Lojain-Sliman](https://github.com/Lojain-Sliman)
